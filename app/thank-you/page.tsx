@@ -27,7 +27,7 @@ export default function ThankYouPage() {
           <ButtonLink href="/contact" variant="secondary">
             Submit Another Request
           </ButtonLink>
-          <ButtonLink href="tel:[Phone Number]">Call Now</ButtonLink>
+          <ButtonLink href="tel:5550104821">Call Now</ButtonLink>
         </div>
       </div>
     </section>

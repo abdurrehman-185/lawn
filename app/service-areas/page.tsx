@@ -5,7 +5,7 @@ import { brand, siteImages } from "@/lib/site-data";
 export const metadata = buildMetadata({
   title: "Service Areas",
   description:
-    "Editable service area content for [City], nearby areas, and [Service Area] with local SEO-friendly structure.",
+    "Editable service area content for Springfield, nearby areas, and Springfield and nearby towns with local SEO-friendly structure.",
   path: "/service-areas",
 });
 

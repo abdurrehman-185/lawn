@@ -7,7 +7,7 @@ import { brand, siteImages } from "@/lib/site-data";
 export const metadata = buildMetadata({
   title: "About",
   description:
-    "Learn how [Business Name] approaches dependable lawn care, landscaping, and property maintenance in [City] and [Service Area].",
+    "Learn how GreenLine Lawn Care approaches dependable lawn care, landscaping, and property maintenance in Springfield and Springfield and nearby towns.",
   path: "/about",
 });
 

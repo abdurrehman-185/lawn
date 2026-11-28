@@ -9,7 +9,7 @@ import { submitQuote } from "./actions";
 export const metadata = buildMetadata({
   title: "Contact / Free Quote",
   description:
-    "Request a free lawn care or landscaping quote in [City] with a mobile-friendly form, visible contact details, and strong trust copy.",
+    "Request a free lawn care or landscaping quote in Springfield with a mobile-friendly form, visible contact details, and strong trust copy.",
   path: "/contact",
 });
 

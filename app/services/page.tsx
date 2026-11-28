@@ -5,7 +5,7 @@ import { allServices, brand, processSteps, siteImages } from "@/lib/site-data";
 export const metadata = buildMetadata({
   title: "Services",
   description:
-    "Explore lawn mowing, edging, trimming, lawn maintenance, landscaping, seasonal cleanup, property maintenance, and snow removal in [City].",
+    "Explore lawn mowing, edging, trimming, lawn maintenance, landscaping, seasonal cleanup, property maintenance, and snow removal in Springfield.",
   path: "/services",
 });
 

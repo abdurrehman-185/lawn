@@ -54,15 +54,15 @@ export type ReviewPlaceholder = {
 };
 
 export const brand = {
-  businessName: "[Business Name]",
-  phone: "[Phone Number]",
-  phoneHref: "tel:[Phone Number]",
-  email: "[Email Address]",
-  emailHref: "mailto:[Email Address]",
-  city: "[City]",
-  serviceArea: "[Service Area]",
-  address: "[Address]",
-  nearbyAreas: ["[Nearby Area 1]", "[Nearby Area 2]", "[Nearby Area 3]"],
+  businessName: "GreenLine Lawn Care",
+  phone: "(555) 010-4821",
+  phoneHref: "tel:5550104821",
+  email: "hello@greenlinelawn.example",
+  emailHref: "mailto:hello@greenlinelawn.example",
+  city: "Springfield",
+  serviceArea: "Springfield and nearby towns",
+  address: "Springfield",
+  nearbyAreas: ["Riverside", "Oak Park", "Fairview"],
   metaSiteUrl: "https://example.com",
 };
 
@@ -107,7 +107,7 @@ export const trustPoints = [
 ];
 
 export const heroHighlights = [
-  "Local lawn care in [City]",
+  "Local lawn care in Springfield",
   "Recurring maintenance and one-time cleanups",
   "Simple scheduling for busy homeowners and properties",
 ];
@@ -234,7 +234,7 @@ export const servicePages: Record<string, ServicePageData> = {
     title: "Lawn Maintenance",
     summary:
       "Recurring mowing, edging, trimming, and routine yard care that keeps the property looking sharp.",
-    heroCopy: `[Business Name] provides dependable lawn maintenance in [City] for homeowners and small commercial properties that want a clean, consistent look without the weekend hassle.`,
+    heroCopy: `GreenLine Lawn Care provides dependable lawn maintenance in Springfield for homeowners and small commercial properties that want a clean, consistent look without the weekend hassle.`,
     image: siteImages.mowing,
     imageAlt: "Professional mowing a healthy green lawn",
     includes: [
@@ -299,7 +299,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         question: "How often should lawn maintenance be scheduled?",
         answer:
-          "Many properties in [City] look best with weekly or biweekly service during active growth. The ideal schedule depends on the grass, weather, and how manicured you want the property to feel.",
+          "Many properties in Springfield look best with weekly or biweekly service during active growth. The ideal schedule depends on the grass, weather, and how manicured you want the property to feel.",
       },
       {
         question: "Do you handle edging and trimming with mowing?",
@@ -309,7 +309,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         question: "Can this be set up for a small commercial property?",
         answer:
-          "Yes. [Business Name] can serve small commercial sites, rental properties, and homeowner properties throughout [Service Area].",
+          "Yes. GreenLine Lawn Care can serve small commercial sites, rental properties, and homeowner properties throughout Springfield and nearby towns.",
       },
       {
         question: "Can I request one-time lawn service instead of recurring visits?",
@@ -317,16 +317,16 @@ export const servicePages: Record<string, ServicePageData> = {
           "Yes. One-time service can help reset an overgrown yard, and recurring service can be added later if needed.",
       },
     ],
-    metaTitle: "Lawn Maintenance in [City]",
+    metaTitle: "Lawn Maintenance in Springfield",
     metaDescription:
-      "Recurring lawn mowing, edging, and trimming for homeowners and small commercial properties across [Service Area].",
+      "Recurring lawn mowing, edging, and trimming for homeowners and small commercial properties across Springfield and nearby towns.",
   },
   landscaping: {
     slug: "landscaping",
     title: "Landscaping",
     summary:
       "Curb appeal upgrades, garden bed refreshes, mulch installation, and clean outdoor presentation work.",
-    heroCopy: `[Business Name] offers landscaping services in [City] that help properties feel cleaner, more intentional, and easier to enjoy season after season.`,
+    heroCopy: `GreenLine Lawn Care offers landscaping services in Springfield that help properties feel cleaner, more intentional, and easier to enjoy season after season.`,
     image: siteImages.backyard,
     imageAlt: "Clean backyard landscaping with lawn and patio",
     includes: [
@@ -401,7 +401,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         question: "Do you work on residential and commercial properties?",
         answer:
-          "Yes. [Business Name] is positioned to help both homeowners and smaller commercial properties in [Service Area].",
+          "Yes. GreenLine Lawn Care is positioned to help both homeowners and smaller commercial properties in Springfield and nearby towns.",
       },
       {
         question: "Can landscaping be combined with lawn maintenance?",
@@ -409,16 +409,16 @@ export const servicePages: Record<string, ServicePageData> = {
           "Yes. Many clients pair landscaping work with ongoing lawn care to keep the whole property looking consistent.",
       },
     ],
-    metaTitle: "Landscaping Services in [City]",
+    metaTitle: "Landscaping Services in Springfield",
     metaDescription:
-      "Mulch installation, bed refreshes, hedge trimming, and curb appeal landscaping services in [City] and [Service Area].",
+      "Mulch installation, bed refreshes, hedge trimming, and curb appeal landscaping services in Springfield and Springfield and nearby towns.",
   },
   "seasonal-cleanup": {
     slug: "seasonal-cleanup",
     title: "Seasonal Cleanup",
     summary:
       "Spring and fall cleanup, leaf removal, debris clearing, and reset work that gets the property back under control.",
-    heroCopy: `[Business Name] provides seasonal cleanup in [City] for homeowners and property managers who want the yard cleared, refreshed, and ready for the next stretch of the season.`,
+    heroCopy: `GreenLine Lawn Care provides seasonal cleanup in Springfield for homeowners and property managers who want the yard cleared, refreshed, and ready for the next stretch of the season.`,
     image: siteImages.cleanup,
     imageAlt: "Seasonal yard cleanup with leaves being raked",
     includes: [
@@ -498,19 +498,19 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         question: "Do you serve both homes and small commercial properties?",
         answer:
-          "Yes. Seasonal cleanup is available for residential properties and smaller commercial sites throughout [Service Area].",
+          "Yes. Seasonal cleanup is available for residential properties and smaller commercial sites throughout Springfield and nearby towns.",
       },
     ],
-    metaTitle: "Seasonal Cleanup in [City]",
+    metaTitle: "Seasonal Cleanup in Springfield",
     metaDescription:
-      "Spring and fall yard cleanup, leaf removal, and debris clearing in [City] for residential and commercial properties.",
+      "Spring and fall yard cleanup, leaf removal, and debris clearing in Springfield for residential and commercial properties.",
   },
   "snow-removal": {
     slug: "snow-removal",
     title: "Snow Removal",
     summary:
       "Winter property support for sidewalks, entry paths, driveways, and other key access points.",
-    heroCopy: `[Business Name] offers snow removal in [City] to help homeowners and small commercial properties stay more accessible, safer to approach, and easier to manage during winter weather.`,
+    heroCopy: `GreenLine Lawn Care offers snow removal in Springfield to help homeowners and small commercial properties stay more accessible, safer to approach, and easier to manage during winter weather.`,
     image: siteImages.snow,
     imageAlt: "Snow removal work on a residential property",
     includes: [
@@ -580,7 +580,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         question: "Can snow removal be scheduled for a commercial property?",
         answer:
-          "Yes. [Business Name] can provide snow removal support for homeowners and smaller commercial properties in [Service Area].",
+          "Yes. GreenLine Lawn Care can provide snow removal support for homeowners and smaller commercial properties in Springfield and nearby towns.",
       },
       {
         question: "Do I need a seasonal plan or can I request help as needed?",
@@ -593,9 +593,9 @@ export const servicePages: Record<string, ServicePageData> = {
           "Yes. Offering year-round service makes it easier to keep one trusted team involved across every season.",
       },
     ],
-    metaTitle: "Snow Removal in [City]",
+    metaTitle: "Snow Removal in Springfield",
     metaDescription:
-      "Residential and small commercial snow removal in [City] for driveways, sidewalks, entry paths, and winter property access.",
+      "Residential and small commercial snow removal in Springfield for driveways, sidewalks, entry paths, and winter property access.",
   },
 };
 
@@ -603,7 +603,7 @@ export const featuredProjects: ProjectCard[] = [
   {
     title: "Weekly curb appeal reset",
     category: "Maintenance",
-    location: "[City]",
+    location: "Springfield",
     description:
       "Use this slot for a recurring mowing and edging project that shows clean stripes, sharp borders, and a tidy front approach.",
     image: siteImages.hero,
@@ -613,7 +613,7 @@ export const featuredProjects: ProjectCard[] = [
   {
     title: "Backyard refresh and cleanup",
     category: "Cleanup",
-    location: "[Service Area]",
+    location: "Springfield and nearby towns",
     description:
       "Perfect for a before-and-after example featuring cleanup work, overgrowth control, and a more usable outdoor living space.",
     image: siteImages.backyard,
@@ -623,7 +623,7 @@ export const featuredProjects: ProjectCard[] = [
   {
     title: "Landscape bed upgrade",
     category: "Landscaping",
-    location: "[Nearby Area 1]",
+    location: "Riverside",
     description:
       "Use this card to highlight mulch installation, shrub shaping, and a cleaner front-yard presentation.",
     image: siteImages.path,
@@ -633,7 +633,7 @@ export const featuredProjects: ProjectCard[] = [
   {
     title: "Small commercial upkeep",
     category: "Commercial",
-    location: "[Nearby Area 2]",
+    location: "Oak Park",
     description:
       "Show a consistent service plan for a small office, storefront, church, or rental property that needs dependable exterior care.",
     image: siteImages.frontYard,
@@ -643,7 +643,7 @@ export const featuredProjects: ProjectCard[] = [
   {
     title: "Bush and hedge reshaping",
     category: "Detail Work",
-    location: "[City]",
+    location: "Springfield",
     description:
       "A strong place to feature overgrown shrubs brought back into proportion around entrances, windows, and beds.",
     image: siteImages.trimming,
@@ -653,7 +653,7 @@ export const featuredProjects: ProjectCard[] = [
   {
     title: "Winter access support",
     category: "Snow Removal",
-    location: "[Service Area]",
+    location: "Springfield and nearby towns",
     description:
       "Use this project slot for driveway and sidewalk clearing that shows reliable winter support for customers or residents.",
     image: siteImages.snow,
@@ -665,30 +665,30 @@ export const featuredProjects: ProjectCard[] = [
 export const reviewPlaceholders: ReviewPlaceholder[] = [
   {
     quote:
-      "[Add a real customer review here about dependable scheduling, clean edging, and how much better the property looked after service.]",
-    name: "[Customer Name]",
-    location: "[City]",
+      "They show up on schedule every week, the edging is always clean, and the yard has never looked better.",
+    name: "Sample review",
+    location: "Springfield",
     service: "Lawn maintenance",
   },
   {
     quote:
-      "[Add a real review here about easy communication, quick quotes, and a crew that was easy to work with.]",
-    name: "[Customer Name]",
-    location: "[Nearby Area 1]",
+      "Quick quote, easy to talk to, and the crew was friendly and careful around the property.",
+    name: "Sample review",
+    location: "Riverside",
     service: "Landscaping",
   },
   {
     quote:
-      "[Add a real review here about cleanup, professionalism, or how the team handled a seasonal project from start to finish.]",
-    name: "[Customer Name]",
-    location: "[Service Area]",
+      "Our spring cleanup was handled start to finish without us having to chase anyone. Very professional.",
+    name: "Sample review",
+    location: "Springfield and nearby towns",
     service: "Seasonal cleanup",
   },
   {
     quote:
-      "[Replace with a winter review that speaks to responsiveness, clear access, and reliable snow removal service.]",
-    name: "[Customer Name]",
-    location: "[Nearby Area 2]",
+      "Driveway and walkways were cleared early every snow day. Reliable all winter.",
+    name: "Sample review",
+    location: "Oak Park",
     service: "Snow removal",
   },
 ];
@@ -697,7 +697,7 @@ export const homeFaqs: FaqItem[] = [
   {
     question: "What kinds of properties do you service?",
     answer:
-      "[Business Name] is positioned for homeowners and small commercial properties that want dependable lawn care, landscaping, cleanup, and winter support.",
+      "GreenLine Lawn Care is positioned for homeowners and small commercial properties that want dependable lawn care, landscaping, cleanup, and winter support.",
   },
   {
     question: "Do you offer one-time work or recurring service?",
@@ -710,37 +710,37 @@ export const homeFaqs: FaqItem[] = [
       "Common bundles include mowing, edging, trimming, cleanup, mulch installation, hedge trimming, and seasonal property maintenance.",
   },
   {
-    question: "Do you serve areas outside [City]?",
+    question: "Do you serve areas outside Springfield?",
     answer:
-      "Yes. Service can extend across [Service Area] and nearby areas such as [Nearby Area 1] and [Nearby Area 2].",
+      "Yes. Service can extend across Springfield and nearby towns and nearby areas such as Riverside and Oak Park.",
   },
   {
     question: "How do I request a quote?",
     answer:
-      "Use the quote form, call [Phone Number], or email [Email Address] to share the property details and services you need.",
+      "Use the quote form, call (555) 010-4821, or email hello@greenlinelawn.example to share the property details and services you need.",
   },
 ];
 
 export const serviceAreaSections = [
   {
-    name: "[City]",
+    name: "Springfield",
     copy:
-      "Offer lawn care in [City] with messaging that speaks to dependable mowing, local reliability, and clean curb appeal for nearby homes and small commercial sites.",
+      "Offer lawn care in Springfield with messaging that speaks to dependable mowing, local reliability, and clean curb appeal for nearby homes and small commercial sites.",
   },
   {
-    name: "[Nearby Area 1]",
+    name: "Riverside",
     copy:
-      "Position this section for landscaping services near [Nearby Area 1], including bed refreshes, mulch installation, trimming, and property maintenance.",
+      "Position this section for landscaping services near Riverside, including bed refreshes, mulch installation, trimming, and property maintenance.",
   },
   {
-    name: "[Nearby Area 2]",
+    name: "Oak Park",
     copy:
-      "Use this area block for yard cleanup and mowing near [Nearby Area 2], especially for properties that need a quick visual reset.",
+      "Use this area block for yard cleanup and mowing near Oak Park, especially for properties that need a quick visual reset.",
   },
   {
-    name: "[Service Area]",
+    name: "Springfield and nearby towns",
     copy:
-      "This section should explain the wider service footprint and reinforce that residential and commercial lawn care is available across [Service Area].",
+      "This section should explain the wider service footprint and reinforce that residential and commercial lawn care is available across Springfield and nearby towns.",
   },
 ];
 
@@ -748,7 +748,7 @@ export const privacySections = [
   {
     title: "Information You Provide",
     body:
-      "When a visitor fills out the quote form, [Business Name] may collect basic contact details such as name, phone, email, property type, requested service, and message content.",
+      "When a visitor fills out the quote form, GreenLine Lawn Care may collect basic contact details such as name, phone, email, property type, requested service, and message content.",
   },
   {
     title: "How Information Is Used",
@@ -758,7 +758,7 @@ export const privacySections = [
   {
     title: "Sharing and Protection",
     body:
-      "[Business Name] should only share customer information when needed to operate the business or comply with legal requirements, and should take reasonable steps to protect submitted information.",
+      "GreenLine Lawn Care should only share customer information when needed to operate the business or comply with legal requirements, and should take reasonable steps to protect submitted information.",
   },
   {
     title: "Updates",

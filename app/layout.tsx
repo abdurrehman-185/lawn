@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 
 import { SiteChrome } from "@/components/site-shell";
+import { DemoPersonalizer } from "@/components/demo-personalizer";
 import { brand } from "@/lib/site-data";
 import "./globals.css";
 
@@ -44,6 +45,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="h-full antialiased">
       <body className="min-h-full">
+        <DemoPersonalizer />
         <SiteChrome>{children}</SiteChrome>
       </body>
     </html>

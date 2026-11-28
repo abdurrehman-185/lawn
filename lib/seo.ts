@@ -66,7 +66,7 @@ export function buildLocalBusinessSchema() {
       streetAddress: brand.address,
       addressLocality: brand.city,
       addressRegion: "[State / Region]",
-      postalCode: "[ZIP Code]",
+      postalCode: "00000",
       addressCountry: "US",
     },
     makesOffer: [

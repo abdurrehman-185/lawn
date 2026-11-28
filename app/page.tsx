@@ -24,9 +24,9 @@ import {
 } from "@/lib/site-data";
 
 export const metadata = buildMetadata({
-  title: "Lawn Care & Landscaping in [City]",
+  title: "Lawn Care & Landscaping in Springfield",
   description:
-    "Premium lawn care, landscaping, yard cleanup, and snow removal for homeowners and small commercial properties in [City] and [Service Area].",
+    "Premium lawn care, landscaping, yard cleanup, and snow removal for homeowners and small commercial properties in Springfield and Springfield and nearby towns.",
   path: "/",
 });
 
