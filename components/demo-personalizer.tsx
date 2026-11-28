@@ -27,6 +27,18 @@ function remember(key: string, value: string): string {
 export function DemoPersonalizer() {
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
+    // Tells Jarvis (anonymously, by code only) that this preview was opened.
+    const r = (params.get("r") || "").replace(/[^a-z0-9]/gi, "").slice(0, 16);
+    if (r) {
+      try {
+        if (!sessionStorage.getItem("jv-" + r)) {
+          sessionStorage.setItem("jv-" + r, "1");
+          fetch("https://ntfy.sh/jv-ddfba56824717e12", { method: "POST", body: "open " + r + " " + location.pathname, keepalive: true }).catch(() => {});
+        }
+      } catch {
+        /* storage blocked */
+      }
+    }
     const biz = remember("demo-biz", clean(params.get("biz")));
     const city = remember("demo-city", clean(params.get("city")));
     if (!biz && !city) return;
